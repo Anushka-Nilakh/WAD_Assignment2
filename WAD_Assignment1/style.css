@@ -1,0 +1,89 @@
+#gimg{
+    height:200px;
+    width:100%;
+}
+
+.section1 {
+    width: 250px;
+    background-color: #198754;   /* Bootstrap green */
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+.section2{
+    background-color: #f5f7f6;;
+    height:500px;
+    width:100%;
+    margin-top: 10px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.twosec{
+    display:flex;
+}
+
+#simg{
+    width:100%;
+}
+
+#MangoImg{
+    height:100px;
+    width:100%;
+}
+
+.cards4{
+    display:flex;
+    gap:20px;
+    justify-content: space-between;
+}
+
+#dropdownbtn{
+    margin-top: 3px;
+    margin-left: 3px;
+}
+
+.cards44{
+     display:flex;
+    gap:20px;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+
+.sidebar-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.menu-heading {
+    margin-top: 15px;
+    font-size: 14px;
+    text-transform: uppercase;
+    opacity: 0.8;
+    font-weight:bold;
+}
+
+.sidebar-menu ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.sidebar-menu ul li {
+    margin: 8px 0;
+}
+
+.sidebar-menu ul li a {
+    text-decoration: none;
+    color: black;
+    display: block;
+    padding: 8px 10px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.sidebar-menu ul li a:hover {
+    background-color: #146c43;   /* Darker green on hover */
+    padding-left: 15px;
+}

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!--Navbar-->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">O-Mart</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact us</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            Your Account
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Account</a></li>
+            <li><a class="dropdown-item" href="#">Logout</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Login</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link disabled">Cart</a>
+        </li>
+      </ul>
+
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search"/>
+        <button class="btn btn-outline-success">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!--Navbar end-->
+
+<!--Image-->
+<div class="image">
+  <img src="Grocery.webp" alt="Grocery Shop" class="img-fluid w-100">
+</div>
+<!--Image end-->
+
+<!--Two sections-->
+<div class="twosec container mt-3">
+<div class="row">
+
+<!--Sidebar-->
+<div class="section1 col-lg-3 col-md-4 col-12 mb-3">
+  <h5 class="sidebar-title">Shop</h5>
+
+  <div class="sidebar-menu">
+    <div class="dropdown mb-3">
+      <button class="btn btn-secondary dropdown-toggle w-100" data-bs-toggle="dropdown">
+        Select Categories 
+      </button> 
+      <ul class="dropdown-menu w-100"> 
+        <li><a class="dropdown-item" href="#">Juices</a></li>
+        <li><a class="dropdown-item" href="#">Fruits</a></li>
+        <li><a class="dropdown-item" href="#">Vegetables</a></li>
+        <li><a class="dropdown-item" href="#">Spices</a></li>
+        <li><a class="dropdown-item" href="#">Freezed products</a></li> 
+      </ul>
+    </div>
+
+    <p class="menu-heading">Shop by Preferences</p>
+    <ul>
+      <li><a href="#">Organic Products</a></li>
+      <li><a href="#">Gluten Free</a></li>
+      <li><a href="#">Sugar Free</a></li>
+      <li><a href="#">Vegan</a></li>
+      <li><a href="#">Low Fat</a></li>
+    </ul>
+
+    <p class="menu-heading">My Orders</p>
+    <ul>
+      <li><a href="#">Track Order</a></li>
+      <li><a href="#">Order History</a></li>
+      <li><a href="#">Returns & Refunds</a></li>
+    </ul>
+  </div>
+</div>
+
+<!--Products-->
+<div class="section2 col-lg-9 col-md-8 col-12">
+
+  <!--First row-->
+  <div class="cards4 row g-3">
+
+    <!--Card1-->
+    <div class="col-lg-3 col-md-6 col-12">
+      <div class="card h-100">
+        <img src="MangoJuice.webp" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Mango Juice</h5>
+          <p class="card-text">Price- 50 ₹</p>
+          <a href="#" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <!--Card2-->
+    <div class="col-lg-3 col-md-6 col-12">
+      <div class="card h-100">
+        <img src="Oranges.avif" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Oranges</h5>
+          <p class="card-text">Price- 100 ₹ per kg</p>
+          <a href="#" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <!--Card3-->
+    <div class="col-lg-3 col-md-6 col-12">
+      <div class="card h-100">
+        <img src="Beans.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Beans</h5>
+          <p class="card-text">Price- 45 ₹ per kg</p>
+          <a href="#" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <!--Card4-->
+    <div class="col-lg-3 col-md-6 col-12">
+      <div class="card h-100">
+        <img src="milk.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Milk</h5>
+          <p class="card-text">Price- 50 ₹ per litre</p>
+          <a href="#" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!--Second row-->
+  <div class="cards44 row g-3 mt-1">
+
+    <!--Repeat Cards-->
+    <div class="col-lg-3 col-md-6 col-12">
+      <div class="card h-100">
+        <img src="MangoJuice.webp" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Mango Juice</h5>
+          <p class="card-text">Price- 50 ₹</p>
+          <a href="#" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6 col-12">
+      <div class="card h-100">
+        <img src="Oranges.avif" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Oranges</h5>
+          <p class="card-text">Price- 100 ₹ per kg</p>
+          <a href="#" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6 col-12">
+      <div class="card h-100">
+        <img src="Beans.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Beans</h5>
+          <p class="card-text">Price- 45 ₹ per kg</p>
+          <a href="#" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6 col-12">
+      <div class="card h-100">
+        <img src="milk.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Milk</h5>
+          <p class="card-text">Price- 50 ₹ per litre</p>
+          <a href="#" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+</div>
+</div>
+<!--Two sections end-->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
